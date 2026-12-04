@@ -6,7 +6,6 @@ on:
 
 jobs:
   build:
-    if: github.event.release.prerelease == false
     uses: earthrover/earth_rover_deployment_tests/.github/workflows/build-ros-debs-central.yml@master
     with:
       target_paths: "earth_rover_diff_drive_controller"
