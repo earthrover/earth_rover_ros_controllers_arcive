@@ -1,6 +1,6 @@
 <package format="2">
   <name>earth_rover_diff_drive_controller</name>
-  <version>1.0.0</version>
+  <version>0.18.0</version>
   <description>Controller for a differential drive mobile base.</description>
   <maintainer email="generic@earthrover.farm">EarthRover</maintainer>
 
